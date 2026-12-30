@@ -1,3 +1,6 @@
+
+The procedures were written using Igor Pro 8.
+
 INSTRUCTIONS:
     This procedures are used to manage EDC spin-ARPES measurements of LOREA beamline at ALBA
 
